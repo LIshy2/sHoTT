@@ -327,7 +327,7 @@ Slices and coslices can also be defined directly as extension types:
       ( coslice-coslice' (coslice'-coslice (a' , f))) (a' , f)
       ( refl , refl)
 
-#def is-id-coslice'-coslice-coslice'
+#def is-id-coslice'-coslice-coslice' uses (A a)
   ( f : coslice')
   : ( coslice'-coslice (coslice-coslice' f) = f)
   :=
@@ -373,7 +373,7 @@ Slices and coslices can also be defined directly as extension types:
       ( slice-slice' (slice'-slice (a' , f))) (a' , f)
       ( refl , refl)
 
-#def is-id-slice'-slice-slice'
+#def is-id-slice'-slice-slice' uses (A a)
   ( f : slice')
   : ( slice'-slice (slice-slice' f) = f)
   :=
@@ -1999,7 +1999,7 @@ Interchange law
 ```
 
 ```rzk title="RS17, Proposition 5.15"
-#def homotopy-interchange-law
+#def homotopy-interchange-law uses (is-segal-A)
   ( f1 f2 f3 : hom A x y)
   ( h1 h2 h3 : hom A y z)
   ( p : f1 = f2)
